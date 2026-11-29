@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T17:37:52.161278+00:00",
+  "updated": "2026-11-29T17:57:06.366791+00:00",
   "items": [
     {
       "title": "Rethinking predictive policing",
@@ -116,14 +116,14 @@
       "source": "OpenAlex"
     },
     {
-      "title": "Enhancing SNN Training via Dynamic Neuronal Threshold Modulation for Automated License Plate Recognition",
-      "url": "https://doi.org/10.48084/etasr.17808",
+      "title": "From Policy to Practice: The ALPR Governance-Practice Gap in Law-Enforcement Automated License Plate Recognition Systems",
+      "url": "https://doi.org/10.5281/zenodo.22153342",
       "year": 2026,
       "source": "OpenAlex"
     },
     {
-      "title": "From Policy to Practice: The ALPR Governance-Practice Gap in Law-Enforcement Automated License Plate Recognition Systems",
-      "url": "https://doi.org/10.5281/zenodo.22153342",
+      "title": "Enhancing SNN Training via Dynamic Neuronal Threshold Modulation for Automated License Plate Recognition",
+      "url": "https://doi.org/10.48084/etasr.17808",
       "year": 2026,
       "source": "OpenAlex"
     },
@@ -278,14 +278,14 @@
       "source": "Crossref"
     },
     {
-      "title": "Predictive Policing Meets Procedural Law",
-      "url": "https://doi.org/10.1201/9781003629146-11",
+      "title": "Predictive Policing: Technology of Stasis",
+      "url": "https://doi.org/10.1353/cul.2026.a1002020",
       "year": 2026,
       "source": "Crossref"
     },
     {
-      "title": "Predictive Policing: Technology of Stasis",
-      "url": "https://doi.org/10.1353/cul.2026.a1002020",
+      "title": "Predictive Policing Meets Procedural Law",
+      "url": "https://doi.org/10.1201/9781003629146-11",
       "year": 2026,
       "source": "Crossref"
     },
@@ -334,6 +334,12 @@
     {
       "title": "Verfassungsrechtliche Grenzen des Predictive Policing",
       "url": "https://doi.org/10.3726/b22537",
+      "year": 2025,
+      "source": "OpenAlex"
+    },
+    {
+      "title": "Major Milestones in the History of Predictive Policing",
+      "url": "https://openalex.org/W7112456119",
       "year": 2025,
       "source": "OpenAlex"
     },
@@ -494,12 +500,6 @@
       "source": "OpenAlex"
     },
     {
-      "title": "Abolishing dragnet surveillance: Assessing the relevance of the movement to defund the police for bulk signals intelligence surveillance",
-      "url": "https://doi.org/10.1080/09615768.2025.2545690",
-      "year": 2025,
-      "source": "OpenAlex"
-    },
-    {
       "title": "Predictive policing",
       "url": "https://doi.org/10.4337/9781035336906.00075",
       "year": 2025,
@@ -584,12 +584,6 @@
       "source": "Crossref"
     },
     {
-      "title": "Risk, Technology, Surveillance, and the Future of Policing",
-      "url": "https://doi.org/10.5040/9798881845834.ch-018",
-      "year": 2025,
-      "source": "Crossref"
-    },
-    {
       "title": "Lived Experiences in Digitalized Policing and AI Surveillance",
       "url": "https://doi.org/10.5553/ejps.000044",
       "year": 2025,
@@ -668,14 +662,14 @@
       "source": "OpenAlex"
     },
     {
-      "title": "Algorithmic policing: The datafication and categorization of everyday life in China\u2019s pandemic technogovernance",
-      "url": "https://doi.org/10.1177/14614448241277193",
+      "title": "Algorithmic policing: Part 1. Tech startups, venture capital and law enforcement in America",
+      "url": "https://doi.org/10.1111/1467-8322.12916",
       "year": 2024,
       "source": "OpenAlex"
     },
     {
-      "title": "Algorithmic policing: Part 1. Tech startups, venture capital and law enforcement in America",
-      "url": "https://doi.org/10.1111/1467-8322.12916",
+      "title": "Algorithmic policing: The datafication and categorization of everyday life in China\u2019s pandemic technogovernance",
+      "url": "https://doi.org/10.1177/14614448241277193",
       "year": 2024,
       "source": "OpenAlex"
     },
@@ -812,20 +806,14 @@
       "source": "OpenAlex"
     },
     {
-      "title": "the predictive policing case",
-      "url": "https://openalex.org/W7112394297",
-      "year": 2023,
-      "source": "OpenAlex"
-    },
-    {
       "title": "Predictive policing and negotiations of (in)formality: Exploring the Swiss case",
       "url": "https://doi.org/10.1016/j.ijlcj.2023.100605",
       "year": 2023,
       "source": "OpenAlex"
     },
     {
-      "title": "Predictive Policing im \u00d6ffentlichen Recht",
-      "url": "https://doi.org/10.31779/plj.24.1.202302.011",
+      "title": "the predictive policing case",
+      "url": "https://openalex.org/W7112394297",
       "year": 2023,
       "source": "OpenAlex"
     },
@@ -926,6 +914,12 @@
       "source": "Crossref"
     },
     {
+      "title": "Predictive Policing im \u00d6ffentlichen Recht",
+      "url": "https://doi.org/10.31779/plj.24.1.202302.011",
+      "year": 2023,
+      "source": "Crossref"
+    },
+    {
       "title": "Das raumbezogene Predictive Policing in Deutschland",
       "url": "https://doi.org/10.5771/9783748942290",
       "year": 2023,
@@ -946,6 +940,12 @@
     {
       "title": "Surveillance arbitration in the era of digital policing",
       "url": "https://doi.org/10.32920/23656785.v1",
+      "year": 2023,
+      "source": "Crossref"
+    },
+    {
+      "title": "Surveillance arbitration in the era of digital policing",
+      "url": "https://doi.org/10.32920/23656785",
       "year": 2023,
       "source": "Crossref"
     }
