@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T17:57:06.366791+00:00",
+  "updated": "2026-11-30T22:41:56.754618+00:00",
   "items": [
     {
       "title": "Rethinking predictive policing",
@@ -176,14 +176,14 @@
       "source": "OpenAlex"
     },
     {
-      "title": "Ethical, Legal, and Governance Framework for AI-Enabled Smart Surveillance in Heterogeneous Policing Networks",
-      "url": "https://doi.org/10.4018/979-8-2600-1533-9.ch010",
+      "title": "AI-Driven Surveillance Auditing to Police Ethically",
+      "url": "https://doi.org/10.5281/zenodo.22144614",
       "year": 2026,
       "source": "OpenAlex"
     },
     {
-      "title": "AI-Driven Surveillance Auditing to Police Ethically",
-      "url": "https://doi.org/10.5281/zenodo.22144614",
+      "title": "Ethical, Legal, and Governance Framework for AI-Enabled Smart Surveillance in Heterogeneous Policing Networks",
+      "url": "https://doi.org/10.4018/979-8-2600-1533-9.ch010",
       "year": 2026,
       "source": "OpenAlex"
     },
@@ -212,26 +212,26 @@
       "source": "OpenAlex"
     },
     {
-      "title": "Urban Surveillance, Safety and the Right to the City: A Theoretical Analysis of AI-Enabled Policing Infrastructure, Public Space and Civic Freedom",
-      "url": "https://doi.org/10.68854/ma1emp09",
-      "year": 2026,
-      "source": "OpenAlex"
-    },
-    {
       "title": "Police Surveillance and Use of Facial Recognition Technology: Charter Issues, Legal Frameworks and Oversight Mechanisms",
       "url": "https://openalex.org/W7162610109",
       "year": 2026,
       "source": "OpenAlex"
     },
     {
-      "title": "Reality Police Shows as a New Arena of Public Oversight: Mediatized Visibility, Mutual Surveillance in Indonesian Policing Context",
-      "url": "https://doi.org/10.31014/aior.1991.09.01.613",
+      "title": "Urban Surveillance, Safety and the Right to the City: A Theoretical Analysis of AI-Enabled Policing Infrastructure, Public Space and Civic Freedom",
+      "url": "https://doi.org/10.68854/ma1emp09",
       "year": 2026,
       "source": "OpenAlex"
     },
     {
       "title": "Review of Gates\u2019 Targeted: Corporations and the Police Surveillance Economy",
       "url": "https://doi.org/10.24908/ss.v24i3.20991",
+      "year": 2026,
+      "source": "OpenAlex"
+    },
+    {
+      "title": "Reality Police Shows as a New Arena of Public Oversight: Mediatized Visibility, Mutual Surveillance in Indonesian Policing Context",
+      "url": "https://doi.org/10.31014/aior.1991.09.01.613",
       "year": 2026,
       "source": "OpenAlex"
     },
@@ -334,12 +334,6 @@
     {
       "title": "Verfassungsrechtliche Grenzen des Predictive Policing",
       "url": "https://doi.org/10.3726/b22537",
-      "year": 2025,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Major Milestones in the History of Predictive Policing",
-      "url": "https://openalex.org/W7112456119",
       "year": 2025,
       "source": "OpenAlex"
     },
@@ -494,8 +488,8 @@
       "source": "OpenAlex"
     },
     {
-      "title": "A Comparative Study On Surveillance Technology Using Machine Learning Models",
-      "url": "https://doi.org/10.63363/aijfr.2025.v06i06.2052",
+      "title": "Abolishing dragnet surveillance: Assessing the relevance of the movement to defund the police for bulk signals intelligence surveillance",
+      "url": "https://doi.org/10.1080/09615768.2025.2545690",
       "year": 2025,
       "source": "OpenAlex"
     },
@@ -590,6 +584,12 @@
       "source": "Crossref"
     },
     {
+      "title": "Risk, Technology, Surveillance, and the Future of Policing",
+      "url": "https://doi.org/10.5040/9798881845834.ch-018",
+      "year": 2025,
+      "source": "Crossref"
+    },
+    {
       "title": "Algorithmic fairness in predictive policing",
       "url": "https://doi.org/10.1007/s43681-024-00541-3",
       "year": 2024,
@@ -662,14 +662,14 @@
       "source": "OpenAlex"
     },
     {
-      "title": "Algorithmic policing: Part 1. Tech startups, venture capital and law enforcement in America",
-      "url": "https://doi.org/10.1111/1467-8322.12916",
+      "title": "Algorithmic policing: The datafication and categorization of everyday life in China\u2019s pandemic technogovernance",
+      "url": "https://doi.org/10.1177/14614448241277193",
       "year": 2024,
       "source": "OpenAlex"
     },
     {
-      "title": "Algorithmic policing: The datafication and categorization of everyday life in China\u2019s pandemic technogovernance",
-      "url": "https://doi.org/10.1177/14614448241277193",
+      "title": "Algorithmic policing: Part 1. Tech startups, venture capital and law enforcement in America",
+      "url": "https://doi.org/10.1111/1467-8322.12916",
       "year": 2024,
       "source": "OpenAlex"
     },
@@ -806,14 +806,20 @@
       "source": "OpenAlex"
     },
     {
+      "title": "the predictive policing case",
+      "url": "https://openalex.org/W7112394297",
+      "year": 2023,
+      "source": "OpenAlex"
+    },
+    {
       "title": "Predictive policing and negotiations of (in)formality: Exploring the Swiss case",
       "url": "https://doi.org/10.1016/j.ijlcj.2023.100605",
       "year": 2023,
       "source": "OpenAlex"
     },
     {
-      "title": "the predictive policing case",
-      "url": "https://openalex.org/W7112394297",
+      "title": "Predictive Policing im \u00d6ffentlichen Recht",
+      "url": "https://doi.org/10.31779/plj.24.1.202302.011",
       "year": 2023,
       "source": "OpenAlex"
     },
@@ -914,12 +920,6 @@
       "source": "Crossref"
     },
     {
-      "title": "Predictive Policing im \u00d6ffentlichen Recht",
-      "url": "https://doi.org/10.31779/plj.24.1.202302.011",
-      "year": 2023,
-      "source": "Crossref"
-    },
-    {
       "title": "Das raumbezogene Predictive Policing in Deutschland",
       "url": "https://doi.org/10.5771/9783748942290",
       "year": 2023,
@@ -940,12 +940,6 @@
     {
       "title": "Surveillance arbitration in the era of digital policing",
       "url": "https://doi.org/10.32920/23656785.v1",
-      "year": 2023,
-      "source": "Crossref"
-    },
-    {
-      "title": "Surveillance arbitration in the era of digital policing",
-      "url": "https://doi.org/10.32920/23656785",
       "year": 2023,
       "source": "Crossref"
     }
