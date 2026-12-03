@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T07:01:07.288844+00:00",
+  "updated": "2026-12-03T11:43:06.486672+00:00",
   "items": [
     {
       "title": "Rethinking predictive policing",
@@ -110,6 +110,12 @@
       "source": "OpenAlex"
     },
     {
+      "title": "From Policy to Practice: The ALPR Governance-Practice Gap in Law-Enforcement Automated License Plate Recognition Systems",
+      "url": "https://doi.org/10.5281/zenodo.22153342",
+      "year": 2026,
+      "source": "OpenAlex"
+    },
+    {
       "title": "Enhancing SNN Training via Dynamic Neuronal Threshold Modulation for Automated License Plate Recognition",
       "url": "https://doi.org/10.48084/etasr.17808",
       "year": 2026,
@@ -118,12 +124,6 @@
     {
       "title": "From Deep Learning to Real-World Surveillance: A Case Study of Flock Safety's Automated License Plate Recognition Network",
       "url": "https://doi.org/10.2139/ssrn.7240498",
-      "year": 2026,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "From Policy to Practice: The ALPR Governance-Practice Gap in Law-Enforcement Automated License Plate Recognition Systems",
-      "url": "https://doi.org/10.5281/zenodo.22153342",
       "year": 2026,
       "source": "OpenAlex"
     },
@@ -206,14 +206,14 @@
       "source": "OpenAlex"
     },
     {
-      "title": "Review of Gates\u2019 Targeted: Corporations and the Police Surveillance Economy",
-      "url": "https://doi.org/10.24908/ss.v24i3.20991",
+      "title": "TOWARDS RESPONSIBLE ARTIFICIAL INTELLIGENCE (AI) GOVERNANCE IN THE MALAYSIAN CRIMINAL JUSTICE SYSTEM: A LEGAL AND ETHICAL APPRAISAL OF PREDICTIVE POLICING AND AI-DRIVEN SURVEILLANCE",
+      "url": "https://doi.org/10.33102/5ykncb04",
       "year": 2026,
       "source": "OpenAlex"
     },
     {
-      "title": "TOWARDS RESPONSIBLE ARTIFICIAL INTELLIGENCE (AI) GOVERNANCE IN THE MALAYSIAN CRIMINAL JUSTICE SYSTEM: A LEGAL AND ETHICAL APPRAISAL OF PREDICTIVE POLICING AND AI-DRIVEN SURVEILLANCE",
-      "url": "https://doi.org/10.33102/5ykncb04",
+      "title": "Review of Gates\u2019 Targeted: Corporations and the Police Surveillance Economy",
+      "url": "https://doi.org/10.24908/ss.v24i3.20991",
       "year": 2026,
       "source": "OpenAlex"
     },
@@ -878,14 +878,14 @@
       "source": "OpenAlex"
     },
     {
-      "title": "The Application of Big Data Predictive Analytics and Surveillance Technologies in the Field of Policing",
-      "url": "https://doi.org/10.1007/978-3-031-21920-7_5",
+      "title": "Policing controversies: undercover policing",
+      "url": "https://doi.org/10.56687/9781447359418-048",
       "year": 2023,
       "source": "OpenAlex"
     },
     {
-      "title": "Policing controversies: undercover policing",
-      "url": "https://doi.org/10.56687/9781447359418-048",
+      "title": "The Application of Big Data Predictive Analytics and Surveillance Technologies in the Field of Policing",
+      "url": "https://doi.org/10.1007/978-3-031-21920-7_5",
       "year": 2023,
       "source": "OpenAlex"
     },
