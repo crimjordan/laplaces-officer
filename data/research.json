@@ -1,162 +1,6 @@
 {
-  "updated": "2026-12-08T21:26:33.121705+00:00",
+  "updated": "2026-12-10T00:10:49.507290+00:00",
   "items": [
-    {
-      "title": "The Ethics of Predictive Policing",
-      "url": "https://doi.org/10.4324/9781003634591-2",
-      "year": 2026,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Rethinking predictive policing",
-      "url": "https://doi.org/10.4324/9781003731115-10",
-      "year": 2026,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Predictive Policing",
-      "url": "https://openalex.org/W7212412914",
-      "year": 2026,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Predictive Policing and Prevention Fit",
-      "url": "https://doi.org/10.5281/zenodo.21432529",
-      "year": 2026,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Co-Creation in Predictive Policing",
-      "url": "https://doi.org/10.4324/9781003671312-17",
-      "year": 2026,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Predictive Policing and the Risk of Algorithmic Bias",
-      "url": "https://openalex.org/W7217219339",
-      "year": 2026,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Quantifying fairness in spatial predictive policing",
-      "url": "https://doi.org/10.1007/s10506-026-09508-7",
-      "year": 2026,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Recidivism and Predictive Policing",
-      "url": "https://doi.org/10.1201/9781003731290-24",
-      "year": 2026,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "THE TECHNOCRATIC GAP: ALGORITHMIC POLICING AND DEMOCRATIC SOLIDARITY IN THE US AND THE EU",
-      "url": "https://openalex.org/W7238551870",
-      "year": 2026,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Governing Algorithmic Policing in Himachal Pradesh: Artificial Intelligence, Privacy, and Constitutional Accountability",
-      "url": "https://doi.org/10.4018/979-8-3373-5228-2.ch002",
-      "year": 2026,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Socioeconomic Drivers of Adult Disproportionate Minority Contact; Data Integrity in Algorithmic Policing",
-      "url": "https://doi.org/10.18130/pd9j-8p30",
-      "year": 2026,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Does Prediction Prevent Crime or Rearrange It? Evidence from Algorithmic Policing in Vancouver",
-      "url": "https://doi.org/10.2139/ssrn.7207318",
-      "year": 2026,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Algorithmic Transformations in Policing Practices",
-      "url": "https://doi.org/10.1093/9780197852712.003.0021",
-      "year": 2026,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Fourth Amendment Rights in the Age of Automated License Plate Recognition Cameras",
-      "url": "https://doi.org/10.2139/ssrn.7583480",
-      "year": 2026,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Lab dataset: Covert, Intelligent, Adversarial attack on automated license plate recognition systems using digital license plates",
-      "url": "https://doi.org/10.34728/fk2/gwcq6k",
-      "year": 2026,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Publicly Disclosed Governance of Private-Sector Automated License Plate Recognition Systems",
-      "url": "https://doi.org/10.5281/zenodo.22182998",
-      "year": 2026,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Automated License Plate Recognition Using Deep Learning for Smart Mobility",
-      "url": "https://doi.org/10.1007/978-3-032-05377-0_14",
-      "year": 2026,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "A Multi-Stage Framework for Vehicle Emission Detection and Automated License Plate Recognition (ALPR)",
-      "url": "https://doi.org/10.17148/ijarcce.2026.15633",
-      "year": 2026,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "From Policy to Practice: The ALPR Governance-Practice Gap in Law-Enforcement Automated License Plate Recognition Systems",
-      "url": "https://doi.org/10.5281/zenodo.22153342",
-      "year": 2026,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Enhancing SNN Training via Dynamic Neuronal Threshold Modulation for Automated License Plate Recognition",
-      "url": "https://doi.org/10.48084/etasr.17808",
-      "year": 2026,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "From Deep Learning to Real-World Surveillance: A Case Study of Flock Safety's Automated License Plate Recognition Network",
-      "url": "https://doi.org/10.2139/ssrn.7240498",
-      "year": 2026,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Surveillance, Safety, and Civil Liberties: Flock Safety Cameras and Automated License Plate Recognition in San Diego A Policy and Civil Liberties Analysis",
-      "url": "https://doi.org/10.2139/ssrn.6750060",
-      "year": 2026,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "A HYBRID MACHINE LEARNING AND SOFT COMPUTING FRAMEWORK FOR AUTOMATED LICENSE PLATE RECOGNITION FROM MOVING VEHICLES: DESIGN, IMPLEMENTATION, AND PERFORMANCE EVALUATION",
-      "url": "https://doi.org/10.58257/ijprems54538",
-      "year": 2026,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Automated License Plate Detection and Recognition",
-      "url": "https://doi.org/10.1007/978-981-96-7545-6_6",
-      "year": 2026,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Evaluating the Effectiveness, Use, and Privacy Implications of Automated License Plate Recognition A Case Study of Flock Safety Camera Networks in Atlanta and Metropolitan Atlanta",
-      "url": "https://doi.org/10.13140/rg.2.2.26237.73448",
-      "year": 2026,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Automated vehicle access control system using license plate recognition",
-      "url": "https://doi.org/10.1038/s41598-026-47210-5",
-      "year": 2026,
-      "source": "OpenAlex"
-    },
     {
       "title": "Regulating AI-Based Policing in India: Lessons from the EU AI Act for Surveillance, Accountability, and Investigative Practices",
       "url": "https://doi.org/10.2991/978-2-38476-547-8_7",
@@ -212,14 +56,14 @@
       "source": "OpenAlex"
     },
     {
-      "title": "Increasing Public Trust Through Police Accountability: A Systematic Literature Review",
-      "url": "https://doi.org/10.21203/rs.3.rs-10318568/v1",
+      "title": "TOWARDS RESPONSIBLE ARTIFICIAL INTELLIGENCE (AI) GOVERNANCE IN THE MALAYSIAN CRIMINAL JUSTICE SYSTEM: A LEGAL AND ETHICAL APPRAISAL OF PREDICTIVE POLICING AND AI-DRIVEN SURVEILLANCE",
+      "url": "https://doi.org/10.33102/5ykncb04",
       "year": 2026,
       "source": "OpenAlex"
     },
     {
-      "title": "TOWARDS RESPONSIBLE ARTIFICIAL INTELLIGENCE (AI) GOVERNANCE IN THE MALAYSIAN CRIMINAL JUSTICE SYSTEM: A LEGAL AND ETHICAL APPRAISAL OF PREDICTIVE POLICING AND AI-DRIVEN SURVEILLANCE",
-      "url": "https://doi.org/10.33102/5ykncb04",
+      "title": "Increasing Public Trust Through Police Accountability: A Systematic Literature Review",
+      "url": "https://doi.org/10.21203/rs.3.rs-10318568/v1",
       "year": 2026,
       "source": "OpenAlex"
     },
@@ -236,14 +80,14 @@
       "source": "OpenAlex"
     },
     {
-      "title": "4IR Meets Police Accountability",
-      "url": "https://doi.org/10.36096/ijbes.v8i6.1550",
+      "title": "Police Surveillance and Use of Facial Recognition Technology: Charter Issues, Legal Frameworks and Oversight Mechanisms",
+      "url": "https://openalex.org/W7162610109",
       "year": 2026,
       "source": "OpenAlex"
     },
     {
-      "title": "Police Surveillance and Use of Facial Recognition Technology: Charter Issues, Legal Frameworks and Oversight Mechanisms",
-      "url": "https://openalex.org/W7162610109",
+      "title": "4IR Meets Police Accountability",
+      "url": "https://doi.org/10.36096/ijbes.v8i6.1550",
       "year": 2026,
       "source": "OpenAlex"
     },
@@ -284,6 +128,18 @@
       "source": "Crossref"
     },
     {
+      "title": "Rethinking predictive policing",
+      "url": "https://doi.org/10.4324/9781003731115-10",
+      "year": 2026,
+      "source": "Crossref"
+    },
+    {
+      "title": "Recidivism and Predictive Policing",
+      "url": "https://doi.org/10.1201/9781003731290-24",
+      "year": 2026,
+      "source": "Crossref"
+    },
+    {
       "title": "Predictive Policing Meets Procedural Law",
       "url": "https://doi.org/10.1201/9781003629146-11",
       "year": 2026,
@@ -296,8 +152,26 @@
       "source": "Crossref"
     },
     {
+      "title": "Co-Creation in Predictive Policing",
+      "url": "https://doi.org/10.4324/9781003671312-17",
+      "year": 2026,
+      "source": "Crossref"
+    },
+    {
+      "title": "The Ethics of Predictive Policing",
+      "url": "https://doi.org/10.4324/9781003634591-2",
+      "year": 2026,
+      "source": "Crossref"
+    },
+    {
       "title": "Surveillance, bias, and justice: Ethical implications of predictive policing in India and the United States",
       "url": "https://doi.org/10.4324/9781003771937-114",
+      "year": 2026,
+      "source": "Crossref"
+    },
+    {
+      "title": "Quantifying fairness in spatial predictive policing",
+      "url": "https://doi.org/10.1007/s10506-026-09508-7",
       "year": 2026,
       "source": "Crossref"
     },
@@ -320,148 +194,10 @@
       "source": "Crossref"
     },
     {
-      "title": "Predictive Policing",
-      "url": "https://doi.org/10.4324/9781003558491-3",
-      "year": 2025,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Predictive Policing",
-      "url": "https://doi.org/10.4324/9781041056393-3",
-      "year": 2025,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Predictive policing",
-      "url": "https://doi.org/10.4337/9781035336906.00075",
-      "year": 2025,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Introduction: the discreet charm of predictive policing",
-      "url": "https://doi.org/10.4337/9781035323036.00006",
-      "year": 2025,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Verfassungsrechtliche Grenzen des Predictive Policing",
-      "url": "https://doi.org/10.3726/b22537",
-      "year": 2025,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Public perception of algorithmic policing in a non-democratic context: evidence from Kazakhstan",
-      "url": "https://doi.org/10.1080/10439463.2025.2489954",
-      "year": 2025,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Algorithmic Policing and Criminal Justice: Legislative Safeguards for AI-Driven Law Enforcement",
-      "url": "https://openalex.org/W7218256017",
-      "year": 2025,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Algorithmic policing: Tech startups, venture capital and law enforcement in America (Part 2)",
-      "url": "https://doi.org/10.1111/1467-8322.12940",
-      "year": 2025,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "On Algorithmic Policing, Policy, and Radical Thought: Repoliticizing the \u201cEnvironment\u201d Against an Analytic of Scale",
-      "url": "https://doi.org/10.1080/24694452.2025.2549062",
-      "year": 2025,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "How Algorithmic Policing Challenges Fundamental Rights Protection in the EU: Lessons from the United Kingdom",
-      "url": "https://doi.org/10.1007/978-3-031-86813-9_9",
-      "year": 2025,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "ALGORITHMIC POLICING AND DUE PROCESS IN CYBERCRIME INVESTIGATIONS: A CONSTITUTIONAL ANALYSIS UNDER ARTICLES 14, 19 AND 21 OF THE INDIAN CONSTITUTION",
-      "url": "https://doi.org/10.29121/shodhsamajik.v2.i2.2025.57",
-      "year": 2025,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Facial Recognition and the U.S. Fourth Amendment: Defining Reasonable Expectations of Privacy in Algorithmic Policing",
-      "url": "https://doi.org/10.31703/gpr.2025(x-iii).19",
-      "year": 2025,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "RUDI: An evidence-based police-centric guide for approaching the development of algorithmic models in policing",
-      "url": "https://doi.org/10.1177/0032258x251372357",
-      "year": 2025,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Human Security as a Legal Standard in Regulating Predictive Policing Algorithms",
-      "url": "https://doi.org/10.54989/stusec.2025.19.02.03",
-      "year": 2025,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Advanced deep learning techniques for automated license plate recognition",
-      "url": "https://doi.org/10.1038/s41598-025-24967-9",
-      "year": 2025,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Automated License Plate Recognition Using YOLOv8 and EasyOCR",
-      "url": "https://doi.org/10.1007/978-981-96-2703-5_20",
-      "year": 2025,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "PatrolVision: Automated License Plate Recognition in the Wild",
-      "url": "https://doi.org/10.1109/southeastcon56624.2025.10971696",
-      "year": 2025,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Performance Evaluation of Yolo Object Detection Models for Automated License Plate Recognition",
-      "url": "https://doi.org/10.63958/azojete/2025/21/02/011",
-      "year": 2025,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "SECURITY FRAMEWORK FOR CYBER-PHYSICAL SMART PARKING SYSTEMS WITH AUTOMATED LICENSE PLATE RECOGNITION",
-      "url": "https://doi.org/10.28925/2663-4023.2025.29.900",
-      "year": 2025,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Advanced IoT-integrated parking systems with automated license plate recognition and payment management",
-      "url": "https://doi.org/10.1038/s41598-025-86441-w",
-      "year": 2025,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Road Space Rationing Using Vehicle's Automated License Plate Recognition: A Comprehensive Survey of Methods",
-      "url": "https://doi.org/10.4018/979-8-3373-4571-0.ch005",
-      "year": 2025,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Architecting a Seamless Entry Protocol: An Automated License Plate Recognition Framework for University Campus Access",
-      "url": "https://doi.org/10.1109/emergin67762.2025.11450908",
-      "year": 2025,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Intelli Ride: AI-Powered Triple Riding and Helmet Compliance Detection with Automated License Plate Recognition using Computer Vision",
-      "url": "https://doi.org/10.36893/jnao.2025.v16i01.0140",
-      "year": 2025,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Implementation of Automated Tolls with License Plate Recognition Using YOLO",
-      "url": "https://doi.org/10.1109/icvadv63329.2025.10961521",
-      "year": 2025,
-      "source": "OpenAlex"
+      "title": "WATCHING THE WATCHERS: CONSTITUTIONAL AND HUMAN RIGHTS IMPLICATIONS OF AI-POWERED MASS SURVEILLANCE, FACIAL RECOGNITION AND PREDICTIVE POLICING",
+      "url": "https://doi.org/10.58532/nbennurv6b3601c5",
+      "year": 2026,
+      "source": "Crossref"
     },
     {
       "title": "Strengthening Surveillance of Fatal Police Violence for Accountability and Racial Justice",
@@ -500,6 +236,24 @@
       "source": "OpenAlex"
     },
     {
+      "title": "Predictive Policing",
+      "url": "https://doi.org/10.4324/9781003558491-3",
+      "year": 2025,
+      "source": "Crossref"
+    },
+    {
+      "title": "Predictive policing",
+      "url": "https://doi.org/10.4337/9781035336906.00075",
+      "year": 2025,
+      "source": "Crossref"
+    },
+    {
+      "title": "Predictive Policing",
+      "url": "https://doi.org/10.4324/9781041056393-3",
+      "year": 2025,
+      "source": "Crossref"
+    },
+    {
       "title": "Predictive Protest Policing",
       "url": "https://doi.org/10.2139/ssrn.5847102",
       "year": 2025,
@@ -520,6 +274,12 @@
     {
       "title": "Critical Perspectives on Predictive Policing",
       "url": "https://doi.org/10.4337/9781035323036",
+      "year": 2025,
+      "source": "Crossref"
+    },
+    {
+      "title": "Verfassungsrechtliche Grenzen des Predictive Policing",
+      "url": "https://doi.org/10.3726/b22537",
       "year": 2025,
       "source": "Crossref"
     },
@@ -560,6 +320,12 @@
       "source": "Crossref"
     },
     {
+      "title": "Introduction: the discreet charm of predictive policing",
+      "url": "https://doi.org/10.4337/9781035323036.00006",
+      "year": 2025,
+      "source": "Crossref"
+    },
+    {
       "title": "Law Enforcement Use of Predictive Policing Approaches",
       "url": "https://doi.org/10.17226/28036",
       "year": 2025,
@@ -572,158 +338,20 @@
       "source": "Crossref"
     },
     {
-      "title": "Lived Experiences in Digitalized Policing and AI Surveillance",
-      "url": "https://doi.org/10.5553/ejps.000044",
-      "year": 2025,
-      "source": "Crossref"
-    },
-    {
       "title": "Risk, Technology, Surveillance, and the Future of Policing",
       "url": "https://doi.org/10.5040/9798881845834.ch-018",
       "year": 2025,
       "source": "Crossref"
     },
     {
-      "title": "Algorithmic fairness in predictive policing",
-      "url": "https://doi.org/10.1007/s43681-024-00541-3",
-      "year": 2024,
-      "source": "OpenAlex"
+      "title": "Lived Experiences in Digitalized Policing and AI Surveillance",
+      "url": "https://doi.org/10.5553/ejps.000044",
+      "year": 2025,
+      "source": "Crossref"
     },
     {
       "title": "Predictive Policing: The Role of AI in Crime Prevention",
       "url": "https://doi.org/10.7753/ijcatr1310.1006",
-      "year": 2024,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "The Effectiveness of Big Data-Driven Predictive Policing: Systematic Review",
-      "url": "https://doi.org/10.1080/24751979.2024.2371781",
-      "year": 2024,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Predictive Policing \u2013 Eine Bestandsaufnahme",
-      "url": "https://doi.org/10.1007/978-3-658-46695-4_2",
-      "year": 2024,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Applicability Predictive Policing in Indonesia Police Agency",
-      "url": "https://doi.org/10.46976/litbangpolri.v27i1.234",
-      "year": 2024,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Predictive Policing: A Fairness-aware Approach",
-      "url": "https://doi.org/10.1142/s0218213024600054",
-      "year": 2024,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "THE MERITS AND ETHICAL CONUNDRUMS OF PREDICTIVE POLICING",
-      "url": "https://doi.org/10.33807/monte.20243099",
-      "year": 2024,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Balancing Safety and Justice, the Ethics of Predictive Policing",
-      "url": "https://doi.org/10.38124/ijisrt/ijisrt24sep617",
-      "year": 2024,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "AI-gestuurde big data policing/predictive policing",
-      "url": "https://openalex.org/W7113308856",
-      "year": 2024,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Predicting Police Misconduct",
-      "url": "https://doi.org/10.3386/w32432",
-      "year": 2024,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Algorithmic Police Reform: 'Reading' a Police Early Intervention Algorithm",
-      "url": "https://doi.org/10.1007/978-3-031-68326-8_10",
-      "year": 2024,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Algorithmic Policing: The Case of Chinese COVID-19 Management",
-      "url": "https://doi.org/10.1007/978-3-031-68298-8_5",
-      "year": 2024,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Exploring the impact of algorithmic policing on social justice: Developing a framework for rhizomatic harm in the pre-crime society",
-      "url": "https://doi.org/10.1177/13624806241246267",
-      "year": 2024,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Algorithmic policing: The datafication and categorization of everyday life in China\u2019s pandemic technogovernance",
-      "url": "https://doi.org/10.1177/14614448241277193",
-      "year": 2024,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Algorithmic policing: Part 1. Tech startups, venture capital and law enforcement in America",
-      "url": "https://doi.org/10.1111/1467-8322.12916",
-      "year": 2024,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Exploring the Impact of Algorithmic Policing on Social Justice: Developing a Framework for Rhizomatic Harm in the Pre-crime Society",
-      "url": "https://doi.org/10.2139/ssrn.4931086",
-      "year": 2024,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Algorithmic crime prevention. From abstract police to precision policing",
-      "url": "https://doi.org/10.1080/10439463.2024.2326516",
-      "year": 2024,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Influence Policing: Domestic Digital Influence Campaigns and Algorithmic Strategic Communications in UK Law Enforcement and Homeland Security",
-      "url": "https://doi.org/10.1093/bjc/azae063",
-      "year": 2024,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Police Data Mining and Classification Based on PDCSC Algorithm in International Police Cooperation",
-      "url": "https://doi.org/10.1145/3653644.3658507",
-      "year": 2024,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Advantages of Automated License Plate Recognition Technology",
-      "url": "https://doi.org/10.36348/merjet.2024.v04i01.003",
-      "year": 2024,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "ADVANTAGES OF AUTOMATED LICENSE PLATE RECOGNITION TECHNOLOGY",
-      "url": "https://doi.org/10.69557/ujrra.v2i4.60",
-      "year": 2024,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Automated License Plate Recognition for Non-Helmeted Motor Riders Using YOLO and OCR",
-      "url": "https://doi.org/10.13052/jmm1550-4646.2021",
-      "year": 2024,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Enhancing Traffic Safety: An Automated License Plate Recognition System for Effective Law Enforcement",
-      "url": "https://doi.org/10.1109/acroset62108.2024.10743360",
-      "year": 2024,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Enhancing Automated Vehicle License Plate Recognition with YOLOv8 and EasyOCR",
-      "url": "https://doi.org/10.51519/journalisi.v6i3.848",
       "year": 2024,
       "source": "OpenAlex"
     },
@@ -740,14 +368,32 @@
       "source": "Crossref"
     },
     {
+      "title": "Predictive Policing \u2013 Eine Bestandsaufnahme",
+      "url": "https://doi.org/10.1007/978-3-658-46695-4_2",
+      "year": 2024,
+      "source": "Crossref"
+    },
+    {
       "title": "Smart Policing, Surveillance, IT and the Future of Policing",
       "url": "https://doi.org/10.4135/9781036233419.n11",
       "year": 2024,
       "source": "Crossref"
     },
     {
+      "title": "Algorithmic fairness in predictive policing",
+      "url": "https://doi.org/10.1007/s43681-024-00541-3",
+      "year": 2024,
+      "source": "Crossref"
+    },
+    {
       "title": "Predictive Policing: A Mathematical Primer",
       "url": "https://doi.org/10.1090/noti2968",
+      "year": 2024,
+      "source": "Crossref"
+    },
+    {
+      "title": "Predictive Policing: A Fairness-aware Approach",
+      "url": "https://doi.org/10.1142/s0218213024600054",
       "year": 2024,
       "source": "Crossref"
     },
@@ -764,6 +410,12 @@
       "source": "Crossref"
     },
     {
+      "title": "Applicability Predictive Policing in Indonesia Police Agency",
+      "url": "https://doi.org/10.46976/litbangpolri.v27i1.234",
+      "year": 2024,
+      "source": "Crossref"
+    },
+    {
       "title": "Predictive Policing als eine technisch-soziale Assemblage",
       "url": "https://doi.org/10.1007/978-3-658-46695-4_5",
       "year": 2024,
@@ -776,92 +428,14 @@
       "source": "Crossref"
     },
     {
-      "title": "Predictive policing and algorithmic fairness",
-      "url": "https://doi.org/10.1007/s11229-023-04189-0",
-      "year": 2023,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "PREDICTIVE POLICING",
-      "url": "https://doi.org/10.20544/icp.8.1.23.p20",
-      "year": 2023,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Predictive Policing und Gefahrenkategorien",
-      "url": "https://doi.org/10.1628/978-3-16-162731-6",
-      "year": 2023,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Artificial Intelligence Adoption in Predictive Policing to Predict Crime Mitigation Performance",
-      "url": "https://doi.org/10.30880/ijscet.2023.14.03.025",
-      "year": 2023,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Staying in control of technology: predictive policing, democracy, and digital sovereignty",
-      "url": "https://doi.org/10.1080/13510347.2023.2197217",
-      "year": 2023,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "the predictive policing case",
-      "url": "https://openalex.org/W7112394297",
-      "year": 2023,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Predictive policing and negotiations of (in)formality: Exploring the Swiss case",
-      "url": "https://doi.org/10.1016/j.ijlcj.2023.100605",
+      "title": "\u2018Crisis\u2019, control and circulation: Biometric surveillance in the policing of the \u2018crimmigrant other\u2019",
+      "url": "https://doi.org/10.1177/14613557231184696",
       "year": 2023,
       "source": "OpenAlex"
     },
     {
       "title": "Algorithmic policing accountability: eight sociotechnical challenges",
       "url": "https://doi.org/10.1080/10439463.2023.2241965",
-      "year": 2023,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Algorithms, policing, and race",
-      "url": "https://doi.org/10.4324/9781003176619-16",
-      "year": 2023,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Big data policing: The use of big data and algorithms by the Netherlands Police",
-      "url": "https://doi.org/10.1093/police/paad061",
-      "year": 2023,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Policing by algorithm: NSW Police\u2019s Suspect Target Management Plan",
-      "url": "https://doi.org/10.1177/1037969x221147745",
-      "year": 2023,
-      "source": "OpenAlex"
-    },
-    {
-      "title": ":The Police Identity Crisis: Hero, Warrior, Guardian, Algorithm",
-      "url": "https://doi.org/10.1086/724541",
-      "year": 2023,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Automated License Plate Detection and Recognition using YOLOv8 and OCR With Tello Drone Camera",
-      "url": "https://doi.org/10.1109/ic3ina60834.2023.10285750",
-      "year": 2023,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "An efficient automated vehicle license plate recognition system under image processing",
-      "url": "https://doi.org/10.11591/ijeecs.v29.i2.pp1055-1062",
-      "year": 2023,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "\u2018Crisis\u2019, control and circulation: Biometric surveillance in the policing of the \u2018crimmigrant other\u2019",
-      "url": "https://doi.org/10.1177/14613557231184696",
       "year": 2023,
       "source": "OpenAlex"
     },
@@ -902,8 +476,26 @@
       "source": "OpenAlex"
     },
     {
+      "title": "PREDICTIVE POLICING",
+      "url": "https://doi.org/10.20544/icp.8.1.23.p20",
+      "year": 2023,
+      "source": "Crossref"
+    },
+    {
+      "title": "Predictive Policing und Gefahrenkategorien",
+      "url": "https://doi.org/10.1628/978-3-16-162731-6",
+      "year": 2023,
+      "source": "Crossref"
+    },
+    {
       "title": "Entrapment, surveillance and covert policing",
       "url": "https://doi.org/10.5040/9781526519542.chapter-007",
+      "year": 2023,
+      "source": "Crossref"
+    },
+    {
+      "title": "Predictive policing and algorithmic fairness",
+      "url": "https://doi.org/10.1007/s11229-023-04189-0",
       "year": 2023,
       "source": "Crossref"
     },
@@ -940,12 +532,6 @@
     {
       "title": "Surveillance arbitration in the era of digital policing",
       "url": "https://doi.org/10.32920/23656785.v1",
-      "year": 2023,
-      "source": "Crossref"
-    },
-    {
-      "title": "Surveillance arbitration in the era of digital policing",
-      "url": "https://doi.org/10.32920/23656785",
       "year": 2023,
       "source": "Crossref"
     }
