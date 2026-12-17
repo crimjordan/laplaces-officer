@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T19:30:19.562385+00:00",
+  "updated": "2026-12-17T15:51:48.074111+00:00",
   "items": [
     {
       "title": "The Ethics of Predictive Policing",
@@ -86,26 +86,20 @@
       "source": "OpenAlex"
     },
     {
-      "title": "The Algorithm Can\u2019t Solve for Justice: Why Banning Algorithmic Tech in Systems of Policing and Punishment Is a Moderate Reform",
-      "url": "https://doi.org/10.1093/9780191996030.003.0010",
-      "year": 2026,
-      "source": "OpenAlex"
-    },
-    {
       "title": "Fourth Amendment Rights in the Age of Automated License Plate Recognition Cameras",
       "url": "https://doi.org/10.2139/ssrn.7583480",
       "year": 2026,
       "source": "OpenAlex"
     },
     {
-      "title": "Publicly Disclosed Governance of Private-Sector Automated License Plate Recognition Systems",
-      "url": "https://doi.org/10.5281/zenodo.22182998",
+      "title": "Lab dataset: Covert, Intelligent, Adversarial attack on automated license plate recognition systems using digital license plates",
+      "url": "https://doi.org/10.34728/fk2/gwcq6k",
       "year": 2026,
       "source": "OpenAlex"
     },
     {
-      "title": "Lab dataset: Covert, Intelligent, Adversarial attack on automated license plate recognition systems using digital license plates",
-      "url": "https://doi.org/10.34728/fk2/gwcq6k",
+      "title": "Publicly Disclosed Governance of Private-Sector Automated License Plate Recognition Systems",
+      "url": "https://doi.org/10.5281/zenodo.22182998",
       "year": 2026,
       "source": "OpenAlex"
     },
@@ -230,14 +224,14 @@
       "source": "OpenAlex"
     },
     {
-      "title": "Reality Police Shows as a New Arena of Public Oversight: Mediatized Visibility, Mutual Surveillance in Indonesian Policing Context",
-      "url": "https://doi.org/10.31014/aior.1991.09.01.613",
+      "title": "Police Surveillance and Use of Facial Recognition Technology: Charter Issues, Legal Frameworks and Oversight Mechanisms",
+      "url": "https://openalex.org/W7162610109",
       "year": 2026,
       "source": "OpenAlex"
     },
     {
-      "title": "Police Surveillance and Use of Facial Recognition Technology: Charter Issues, Legal Frameworks and Oversight Mechanisms",
-      "url": "https://openalex.org/W7162610109",
+      "title": "Reality Police Shows as a New Arena of Public Oversight: Mediatized Visibility, Mutual Surveillance in Indonesian Policing Context",
+      "url": "https://doi.org/10.31014/aior.1991.09.01.613",
       "year": 2026,
       "source": "OpenAlex"
     },
@@ -590,14 +584,14 @@
       "source": "Crossref"
     },
     {
-      "title": "Lived Experiences in Digitalized Policing and AI Surveillance",
-      "url": "https://doi.org/10.5553/ejps.000044",
+      "title": "Risk, Technology, Surveillance, and the Future of Policing",
+      "url": "https://doi.org/10.5040/9798881845834.ch-018",
       "year": 2025,
       "source": "Crossref"
     },
     {
-      "title": "Risk, Technology, Surveillance, and the Future of Policing",
-      "url": "https://doi.org/10.5040/9798881845834.ch-018",
+      "title": "Lived Experiences in Digitalized Policing and AI Surveillance",
+      "url": "https://doi.org/10.5553/ejps.000044",
       "year": 2025,
       "source": "Crossref"
     },
@@ -674,14 +668,14 @@
       "source": "OpenAlex"
     },
     {
-      "title": "Algorithmic policing: The datafication and categorization of everyday life in China\u2019s pandemic technogovernance",
-      "url": "https://doi.org/10.1177/14614448241277193",
+      "title": "Algorithmic policing: Part 1. Tech startups, venture capital and law enforcement in America",
+      "url": "https://doi.org/10.1111/1467-8322.12916",
       "year": 2024,
       "source": "OpenAlex"
     },
     {
-      "title": "Algorithmic policing: Part 1. Tech startups, venture capital and law enforcement in America",
-      "url": "https://doi.org/10.1111/1467-8322.12916",
+      "title": "Algorithmic policing: The datafication and categorization of everyday life in China\u2019s pandemic technogovernance",
+      "url": "https://doi.org/10.1177/14614448241277193",
       "year": 2024,
       "source": "OpenAlex"
     },
@@ -844,6 +838,12 @@
     {
       "title": "Policing by algorithm: NSW Police\u2019s Suspect Target Management Plan",
       "url": "https://doi.org/10.1177/1037969x221147745",
+      "year": 2023,
+      "source": "OpenAlex"
+    },
+    {
+      "title": ":The Police Identity Crisis: Hero, Warrior, Guardian, Algorithm",
+      "url": "https://doi.org/10.1086/724541",
       "year": 2023,
       "source": "OpenAlex"
     },
