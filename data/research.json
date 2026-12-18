@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-17T15:51:48.074111+00:00",
+  "updated": "2026-12-18T15:49:28.105788+00:00",
   "items": [
     {
-      "title": "The Ethics of Predictive Policing",
-      "url": "https://doi.org/10.4324/9781003634591-2",
+      "title": "Rethinking predictive policing",
+      "url": "https://doi.org/10.4324/9781003731115-10",
       "year": 2026,
       "source": "OpenAlex"
     },
     {
-      "title": "Rethinking predictive policing",
-      "url": "https://doi.org/10.4324/9781003731115-10",
+      "title": "The Ethics of Predictive Policing",
+      "url": "https://doi.org/10.4324/9781003634591-2",
       "year": 2026,
       "source": "OpenAlex"
     },
@@ -92,14 +92,14 @@
       "source": "OpenAlex"
     },
     {
-      "title": "Lab dataset: Covert, Intelligent, Adversarial attack on automated license plate recognition systems using digital license plates",
-      "url": "https://doi.org/10.34728/fk2/gwcq6k",
+      "title": "Publicly Disclosed Governance of Private-Sector Automated License Plate Recognition Systems",
+      "url": "https://doi.org/10.5281/zenodo.22182998",
       "year": 2026,
       "source": "OpenAlex"
     },
     {
-      "title": "Publicly Disclosed Governance of Private-Sector Automated License Plate Recognition Systems",
-      "url": "https://doi.org/10.5281/zenodo.22182998",
+      "title": "Lab dataset: Covert, Intelligent, Adversarial attack on automated license plate recognition systems using digital license plates",
+      "url": "https://doi.org/10.34728/fk2/gwcq6k",
       "year": 2026,
       "source": "OpenAlex"
     },
@@ -146,14 +146,14 @@
       "source": "OpenAlex"
     },
     {
-      "title": "Evaluating the Effectiveness, Use, and Privacy Implications of Automated License Plate Recognition A Case Study of Flock Safety Camera Networks in Atlanta and Metropolitan Atlanta",
-      "url": "https://doi.org/10.13140/rg.2.2.26237.73448",
+      "title": "Automated License Plate Detection and Recognition",
+      "url": "https://doi.org/10.1007/978-981-96-7545-6_6",
       "year": 2026,
       "source": "OpenAlex"
     },
     {
-      "title": "Automated License Plate Detection and Recognition",
-      "url": "https://doi.org/10.1007/978-981-96-7545-6_6",
+      "title": "Evaluating the Effectiveness, Use, and Privacy Implications of Automated License Plate Recognition A Case Study of Flock Safety Camera Networks in Atlanta and Metropolitan Atlanta",
+      "url": "https://doi.org/10.13140/rg.2.2.26237.73448",
       "year": 2026,
       "source": "OpenAlex"
     },
@@ -206,32 +206,14 @@
       "source": "OpenAlex"
     },
     {
+      "title": "When Visibility Fails: Police Accountability and the Contradictions of Democratic Governance",
+      "url": "https://doi.org/10.2139/ssrn.7793623",
+      "year": 2026,
+      "source": "OpenAlex"
+    },
+    {
       "title": "Legal Updates on Futuristic Policing Systems Based on Digital Technology to Improve Police Professionalism and Law Enforcement Accountability in Indonesia",
       "url": "https://doi.org/10.38035/gijlss.v4i3.1286",
-      "year": 2026,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "TOWARDS RESPONSIBLE ARTIFICIAL INTELLIGENCE (AI) GOVERNANCE IN THE MALAYSIAN CRIMINAL JUSTICE SYSTEM: A LEGAL AND ETHICAL APPRAISAL OF PREDICTIVE POLICING AND AI-DRIVEN SURVEILLANCE",
-      "url": "https://doi.org/10.33102/5ykncb04",
-      "year": 2026,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Urban Surveillance, Safety and the Right to the City: A Theoretical Analysis of AI-Enabled Policing Infrastructure, Public Space and Civic Freedom",
-      "url": "https://doi.org/10.68854/ma1emp09",
-      "year": 2026,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Police Surveillance and Use of Facial Recognition Technology: Charter Issues, Legal Frameworks and Oversight Mechanisms",
-      "url": "https://openalex.org/W7162610109",
-      "year": 2026,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Reality Police Shows as a New Arena of Public Oversight: Mediatized Visibility, Mutual Surveillance in Indonesian Policing Context",
-      "url": "https://doi.org/10.31014/aior.1991.09.01.613",
       "year": 2026,
       "source": "OpenAlex"
     },
@@ -242,8 +224,32 @@
       "source": "OpenAlex"
     },
     {
+      "title": "TOWARDS RESPONSIBLE ARTIFICIAL INTELLIGENCE (AI) GOVERNANCE IN THE MALAYSIAN CRIMINAL JUSTICE SYSTEM: A LEGAL AND ETHICAL APPRAISAL OF PREDICTIVE POLICING AND AI-DRIVEN SURVEILLANCE",
+      "url": "https://doi.org/10.33102/5ykncb04",
+      "year": 2026,
+      "source": "OpenAlex"
+    },
+    {
+      "title": "Reality Police Shows as a New Arena of Public Oversight: Mediatized Visibility, Mutual Surveillance in Indonesian Policing Context",
+      "url": "https://doi.org/10.31014/aior.1991.09.01.613",
+      "year": 2026,
+      "source": "OpenAlex"
+    },
+    {
+      "title": "Urban Surveillance, Safety and the Right to the City: A Theoretical Analysis of AI-Enabled Policing Infrastructure, Public Space and Civic Freedom",
+      "url": "https://doi.org/10.68854/ma1emp09",
+      "year": 2026,
+      "source": "OpenAlex"
+    },
+    {
       "title": "Increasing Public Trust Through Police Accountability: A Systematic Literature Review",
       "url": "https://doi.org/10.21203/rs.3.rs-10318568/v1",
+      "year": 2026,
+      "source": "OpenAlex"
+    },
+    {
+      "title": "Police Surveillance and Use of Facial Recognition Technology: Charter Issues, Legal Frameworks and Oversight Mechanisms",
+      "url": "https://openalex.org/W7162610109",
       "year": 2026,
       "source": "OpenAlex"
     },
@@ -494,14 +500,14 @@
       "source": "OpenAlex"
     },
     {
-      "title": "Ethical and Legal Implications of Using AI for Predictive Policing in Child Offenses: Striking a Balance Between Safety and Surveillance",
-      "url": "https://openalex.org/W7216361500",
+      "title": "Does data count? The politics of complaint, data and police accountability.",
+      "url": "https://doi.org/10.17159/sacq.n74.7785",
       "year": 2025,
       "source": "OpenAlex"
     },
     {
-      "title": "Does data count? The politics of complaint, data and police accountability.",
-      "url": "https://doi.org/10.17159/sacq.n74.7785",
+      "title": "Ethical and Legal Implications of Using AI for Predictive Policing in Child Offenses: Striking a Balance Between Safety and Surveillance",
+      "url": "https://openalex.org/W7216361500",
       "year": 2025,
       "source": "OpenAlex"
     },
@@ -544,12 +550,6 @@
     {
       "title": "Review of Vogiatzoglou\u2019s Mass Data Surveillance and Predictive Policing: Contested Foundations and Human Rights Impact",
       "url": "https://doi.org/10.24908/ss.v23i4.20063",
-      "year": 2025,
-      "source": "Crossref"
-    },
-    {
-      "title": "11 Policing Borders: States of Surveillance",
-      "url": "https://doi.org/10.56687/9781529239850-014",
       "year": 2025,
       "source": "Crossref"
     },
@@ -668,14 +668,14 @@
       "source": "OpenAlex"
     },
     {
-      "title": "Algorithmic policing: Part 1. Tech startups, venture capital and law enforcement in America",
-      "url": "https://doi.org/10.1111/1467-8322.12916",
+      "title": "Algorithmic policing: The datafication and categorization of everyday life in China\u2019s pandemic technogovernance",
+      "url": "https://doi.org/10.1177/14614448241277193",
       "year": 2024,
       "source": "OpenAlex"
     },
     {
-      "title": "Algorithmic policing: The datafication and categorization of everyday life in China\u2019s pandemic technogovernance",
-      "url": "https://doi.org/10.1177/14614448241277193",
+      "title": "Algorithmic policing: Part 1. Tech startups, venture capital and law enforcement in America",
+      "url": "https://doi.org/10.1111/1467-8322.12916",
       "year": 2024,
       "source": "OpenAlex"
     },
@@ -878,14 +878,14 @@
       "source": "OpenAlex"
     },
     {
-      "title": "Police custody in Australia: A call for transparency and accountability",
-      "url": "https://doi.org/10.1016/j.anzjph.2023.100040",
+      "title": "Principles for Accountable Policing",
+      "url": "https://openalex.org/W7113635939",
       "year": 2023,
       "source": "OpenAlex"
     },
     {
-      "title": "Principles for Accountable Policing",
-      "url": "https://openalex.org/W7113635939",
+      "title": "Police custody in Australia: A call for transparency and accountability",
+      "url": "https://doi.org/10.1016/j.anzjph.2023.100040",
       "year": 2023,
       "source": "OpenAlex"
     },
@@ -898,12 +898,6 @@
     {
       "title": "Oversight and accountability for serious incidents in Canada: Who polices the police?",
       "url": "https://doi.org/10.1111/capa.12538",
-      "year": 2023,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Surveillance And Resistance: Police Use of Technology and Activist Mobilization in the San Francisco Bay Area",
-      "url": "https://doi.org/10.5070/b337162076",
       "year": 2023,
       "source": "OpenAlex"
     },
@@ -946,6 +940,12 @@
     {
       "title": "Surveillance arbitration in the era of digital policing",
       "url": "https://doi.org/10.32920/23656785.v1",
+      "year": 2023,
+      "source": "Crossref"
+    },
+    {
+      "title": "Surveillance arbitration in the era of digital policing",
+      "url": "https://doi.org/10.32920/23656785",
       "year": 2023,
       "source": "Crossref"
     }
