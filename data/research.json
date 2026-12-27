@@ -1,15 +1,21 @@
 {
-  "updated": "2026-12-26T15:44:50.010815+00:00",
+  "updated": "2026-12-27T16:19:40.979217+00:00",
   "items": [
     {
-      "title": "Rethinking predictive policing",
-      "url": "https://doi.org/10.4324/9781003731115-10",
-      "year": 2026,
-      "source": "OpenAlex"
+      "title": "Algorithmic Carcerality and Predictive Policing: A Critical Legal Analysis of Digital Surveillance in Indonesia",
+      "url": "https://doi.org/10.84079/ijcls.v2i1.156",
+      "year": 2027,
+      "source": "Crossref"
     },
     {
       "title": "The Ethics of Predictive Policing",
       "url": "https://doi.org/10.4324/9781003634591-2",
+      "year": 2026,
+      "source": "OpenAlex"
+    },
+    {
+      "title": "Rethinking predictive policing",
+      "url": "https://doi.org/10.4324/9781003731115-10",
       "year": 2026,
       "source": "OpenAlex"
     },
@@ -940,12 +946,6 @@
     {
       "title": "Surveillance arbitration in the era of digital policing",
       "url": "https://doi.org/10.32920/23656785.v1",
-      "year": 2023,
-      "source": "Crossref"
-    },
-    {
-      "title": "Surveillance arbitration in the era of digital policing",
-      "url": "https://doi.org/10.32920/23656785",
       "year": 2023,
       "source": "Crossref"
     }
