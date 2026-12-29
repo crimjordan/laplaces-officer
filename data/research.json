@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T20:07:53.824013+00:00",
+  "updated": "2026-12-29T17:22:22.917482+00:00",
   "items": [
     {
       "title": "Algorithmic Carcerality and Predictive Policing: A Critical Legal Analysis of Digital Surveillance in Indonesia",
@@ -64,6 +64,18 @@
     {
       "title": "Socioeconomic Drivers of Adult Disproportionate Minority Contact; Data Integrity in Algorithmic Policing",
       "url": "https://doi.org/10.18130/pd9j-8p30",
+      "year": 2026,
+      "source": "OpenAlex"
+    },
+    {
+      "title": "Causal Impact of Algorithmic Police Patrol Allocation in Cape Town: Difference-in-Differences with Spatial Spillover Bounds",
+      "url": "https://doi.org/10.5281/zenodo.25711987",
+      "year": 2026,
+      "source": "OpenAlex"
+    },
+    {
+      "title": "Causal Impact of Algorithmic Police Patrol Allocation in Cape Town: Difference-in-Differences with Spatial Spillover Bounds",
+      "url": "https://doi.org/10.83842/ajai_artificial_intelligen_39.66245",
       "year": 2026,
       "source": "OpenAlex"
     },
@@ -212,14 +224,14 @@
       "source": "OpenAlex"
     },
     {
-      "title": "Reality Police Shows as a New Arena of Public Oversight: Mediatized Visibility, Mutual Surveillance in Indonesian Policing Context",
-      "url": "https://doi.org/10.31014/aior.1991.09.01.613",
+      "title": "TOWARDS RESPONSIBLE ARTIFICIAL INTELLIGENCE (AI) GOVERNANCE IN THE MALAYSIAN CRIMINAL JUSTICE SYSTEM: A LEGAL AND ETHICAL APPRAISAL OF PREDICTIVE POLICING AND AI-DRIVEN SURVEILLANCE",
+      "url": "https://doi.org/10.33102/5ykncb04",
       "year": 2026,
       "source": "OpenAlex"
     },
     {
-      "title": "TOWARDS RESPONSIBLE ARTIFICIAL INTELLIGENCE (AI) GOVERNANCE IN THE MALAYSIAN CRIMINAL JUSTICE SYSTEM: A LEGAL AND ETHICAL APPRAISAL OF PREDICTIVE POLICING AND AI-DRIVEN SURVEILLANCE",
-      "url": "https://doi.org/10.33102/5ykncb04",
+      "title": "Reality Police Shows as a New Arena of Public Oversight: Mediatized Visibility, Mutual Surveillance in Indonesian Policing Context",
+      "url": "https://doi.org/10.31014/aior.1991.09.01.613",
       "year": 2026,
       "source": "OpenAlex"
     },
@@ -290,14 +302,14 @@
       "source": "Crossref"
     },
     {
-      "title": "Predictive Policing Meets Procedural Law",
-      "url": "https://doi.org/10.1201/9781003629146-11",
+      "title": "Predictive Policing: Technology of Stasis",
+      "url": "https://doi.org/10.1353/cul.2026.a1002020",
       "year": 2026,
       "source": "Crossref"
     },
     {
-      "title": "Predictive Policing: Technology of Stasis",
-      "url": "https://doi.org/10.1353/cul.2026.a1002020",
+      "title": "Predictive Policing Meets Procedural Law",
+      "url": "https://doi.org/10.1201/9781003629146-11",
       "year": 2026,
       "source": "Crossref"
     },
@@ -338,14 +350,14 @@
       "source": "OpenAlex"
     },
     {
-      "title": "Predictive policing",
-      "url": "https://doi.org/10.4337/9781035336906.00075",
+      "title": "Predictive Policing",
+      "url": "https://doi.org/10.4324/9781041056393-3",
       "year": 2025,
       "source": "OpenAlex"
     },
     {
-      "title": "Predictive Policing",
-      "url": "https://doi.org/10.4324/9781041056393-3",
+      "title": "Predictive policing",
+      "url": "https://doi.org/10.4337/9781035336906.00075",
       "year": 2025,
       "source": "OpenAlex"
     },
@@ -844,12 +856,6 @@
     {
       "title": "Policing by algorithm: NSW Police\u2019s Suspect Target Management Plan",
       "url": "https://doi.org/10.1177/1037969x221147745",
-      "year": 2023,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Exploring Police Perspectives on Algorithmic Transparency: A Qualitative Analysis of Police Interviews in the UK",
-      "url": "https://doi.org/10.1145/3617694.3623246",
       "year": 2023,
       "source": "OpenAlex"
     },
