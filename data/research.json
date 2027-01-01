@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T17:18:25.542558+00:00",
+  "updated": "2027-01-01T17:33:36.618636+00:00",
   "items": [
     {
       "title": "Algorithmic Carcerality and Predictive Policing: A Critical Legal Analysis of Digital Surveillance in Indonesia",
@@ -40,12 +40,6 @@
     {
       "title": "Predictive Policing and the Risk of Algorithmic Bias",
       "url": "https://doi.org/10.5281/zenodo.25047798",
-      "year": 2026,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Quantifying fairness in spatial predictive policing",
-      "url": "https://doi.org/10.1007/s10506-026-09508-7",
       "year": 2026,
       "source": "OpenAlex"
     },
@@ -170,6 +164,12 @@
       "source": "OpenAlex"
     },
     {
+      "title": "ALGORITHMIC SURVEILLANCE AND POLICE ACCOUNTABILITY IN NIGERIA: RETHINKING PUBLIC SAFETY, PRIVACY AND CITIZENS\u2019 RIGHTS IN THE DIGITAL AGE",
+      "url": "https://doi.org/10.57233/gujos.v6i2.12",
+      "year": 2026,
+      "source": "OpenAlex"
+    },
+    {
       "title": "Regulating AI-Based Policing in India: Lessons from the EU AI Act for Surveillance, Accountability, and Investigative Practices",
       "url": "https://doi.org/10.2991/978-2-38476-547-8_7",
       "year": 2026,
@@ -224,14 +224,14 @@
       "source": "OpenAlex"
     },
     {
-      "title": "TOWARDS RESPONSIBLE ARTIFICIAL INTELLIGENCE (AI) GOVERNANCE IN THE MALAYSIAN CRIMINAL JUSTICE SYSTEM: A LEGAL AND ETHICAL APPRAISAL OF PREDICTIVE POLICING AND AI-DRIVEN SURVEILLANCE",
-      "url": "https://doi.org/10.33102/5ykncb04",
+      "title": "Reality Police Shows as a New Arena of Public Oversight: Mediatized Visibility, Mutual Surveillance in Indonesian Policing Context",
+      "url": "https://doi.org/10.31014/aior.1991.09.01.613",
       "year": 2026,
       "source": "OpenAlex"
     },
     {
-      "title": "Reality Police Shows as a New Arena of Public Oversight: Mediatized Visibility, Mutual Surveillance in Indonesian Policing Context",
-      "url": "https://doi.org/10.31014/aior.1991.09.01.613",
+      "title": "TOWARDS RESPONSIBLE ARTIFICIAL INTELLIGENCE (AI) GOVERNANCE IN THE MALAYSIAN CRIMINAL JUSTICE SYSTEM: A LEGAL AND ETHICAL APPRAISAL OF PREDICTIVE POLICING AND AI-DRIVEN SURVEILLANCE",
+      "url": "https://doi.org/10.33102/5ykncb04",
       "year": 2026,
       "source": "OpenAlex"
     },
@@ -302,14 +302,20 @@
       "source": "Crossref"
     },
     {
+      "title": "Predictive Policing Meets Procedural Law",
+      "url": "https://doi.org/10.1201/9781003629146-11",
+      "year": 2026,
+      "source": "Crossref"
+    },
+    {
       "title": "Predictive Policing: Technology of Stasis",
       "url": "https://doi.org/10.1353/cul.2026.a1002020",
       "year": 2026,
       "source": "Crossref"
     },
     {
-      "title": "Predictive Policing Meets Procedural Law",
-      "url": "https://doi.org/10.1201/9781003629146-11",
+      "title": "Quantifying fairness in spatial predictive policing",
+      "url": "https://doi.org/10.1007/s10506-026-09508-7",
       "year": 2026,
       "source": "Crossref"
     },
@@ -338,8 +344,20 @@
       "source": "Crossref"
     },
     {
+      "title": "WATCHING THE WATCHERS: CONSTITUTIONAL AND HUMAN RIGHTS IMPLICATIONS OF AI-POWERED MASS SURVEILLANCE, FACIAL RECOGNITION AND PREDICTIVE POLICING",
+      "url": "https://doi.org/10.58532/nbennurv6b3601c5",
+      "year": 2026,
+      "source": "Crossref"
+    },
+    {
       "title": "Predictive Policing",
       "url": "https://doi.org/10.4324/9781003558491-3",
+      "year": 2025,
+      "source": "OpenAlex"
+    },
+    {
+      "title": "Predictive policing",
+      "url": "https://doi.org/10.4337/9781035336906.00075",
       "year": 2025,
       "source": "OpenAlex"
     },
@@ -352,12 +370,6 @@
     {
       "title": "Introduction: the discreet charm of predictive policing",
       "url": "https://doi.org/10.4337/9781035323036.00006",
-      "year": 2025,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Predictive policing",
-      "url": "https://doi.org/10.4337/9781035336906.00075",
       "year": 2025,
       "source": "OpenAlex"
     },
@@ -608,12 +620,6 @@
       "source": "Crossref"
     },
     {
-      "title": "Lived Experiences in Digitalized Policing and AI Surveillance",
-      "url": "https://doi.org/10.5553/ejps.000044",
-      "year": 2025,
-      "source": "Crossref"
-    },
-    {
       "title": "Algorithmic fairness in predictive policing",
       "url": "https://doi.org/10.1007/s43681-024-00541-3",
       "year": 2024,
@@ -836,6 +842,12 @@
       "source": "OpenAlex"
     },
     {
+      "title": "the predictive policing case",
+      "url": "https://openalex.org/W7112394297",
+      "year": 2023,
+      "source": "OpenAlex"
+    },
+    {
       "title": "Algorithmic policing accountability: eight sociotechnical challenges",
       "url": "https://doi.org/10.1080/10439463.2023.2241965",
       "year": 2023,
@@ -892,12 +904,6 @@
     {
       "title": "Surveillance And Resistance: Police Use of Technology and Activist Mobilization in the San Francisco Bay Area",
       "url": "https://doi.org/10.5070/b337162076",
-      "year": 2023,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Big Data in Predictive Policing: Ethical and Practical Challenges",
-      "url": "https://doi.org/10.71465/ajdsa1014",
       "year": 2023,
       "source": "OpenAlex"
     },
