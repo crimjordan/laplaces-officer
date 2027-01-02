@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T17:33:36.618636+00:00",
+  "updated": "2027-01-02T16:23:34.958468+00:00",
   "items": [
     {
       "title": "Algorithmic Carcerality and Predictive Policing: A Critical Legal Analysis of Digital Surveillance in Indonesia",
@@ -64,6 +64,12 @@
     {
       "title": "Causal Impact of Algorithmic Police Patrol Allocation in Cape Town: Difference-in-Differences with Spatial Spillover Bounds",
       "url": "https://doi.org/10.5281/zenodo.25711987",
+      "year": 2026,
+      "source": "OpenAlex"
+    },
+    {
+      "title": "Algorithmic Policing at a Crossroads: Bias, Accountability, and the Limits of Trust in AI-Enabled Law Enforcement",
+      "url": "https://openalex.org/W7255844772",
       "year": 2026,
       "source": "OpenAlex"
     },
@@ -430,12 +436,6 @@
     {
       "title": "RUDI: An evidence-based police-centric guide for approaching the development of algorithmic models in policing",
       "url": "https://doi.org/10.1177/0032258x251372357",
-      "year": 2025,
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Human Security as a Legal Standard in Regulating Predictive Policing Algorithms",
-      "url": "https://doi.org/10.54989/stusec.2025.19.02.03",
       "year": 2025,
       "source": "OpenAlex"
     },
